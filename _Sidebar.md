@@ -1,7 +1,0 @@
-  * [Home](https://github.com/EfimenkoAndrew/SimpleApp/wiki/Home)
-  * [Installation](https://github.com/EfimenkoAndrew/SimpleApp/wiki/Installation)
-  * [Usage](https://github.com/EfimenkoAndrew/SimpleApp/wiki/Usage)
-    * [Tutorial mode](https://github.com/EfimenkoAndrew/SimpleApp/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/EfimenkoAndrew/SimpleApp/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/EfimenkoAndrew/SimpleApp/wiki/Usage%3A-Command-line-modifiers)
-  * [Roadmap](https://github.com/EfimenkoAndrew/SimpleApp/wiki/Roadmap)
